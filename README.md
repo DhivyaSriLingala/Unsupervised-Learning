@@ -1,10 +1,10 @@
-# Day 10 — Unsupervised Learning
+# Unsupervised Learning
 
 ## KMeans Clustering · PCA · Anomaly Detection
 
 ![Day 10 — Unsupervised Learning](./Day-10.png)
 
-On Day 10 of my AI learning journey, I moved from **supervised learning**, where models learn from labeled examples, to **unsupervised learning**, where models discover patterns in data without being given the correct answers.
+Today, I moved from **supervised learning**, where models learn from labeled examples, to **unsupervised learning**, where models discover patterns in data without being given the correct answers.
 
 I used a house-price dataset to explore three important unsupervised learning techniques:
 
