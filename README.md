@@ -2,7 +2,7 @@
 
 ## KMeans Clustering · PCA · Anomaly Detection
 
-![Day 10 — Unsupervised Learning](./Day-10.png)
+![Day 10 - Unsupervised Learning](./Day-10.png)
 
 Today, I moved from **supervised learning**, where models learn from labeled examples, to **unsupervised learning**, where models discover patterns in data without being given the correct answers.
 
@@ -144,4 +144,4 @@ Day 10 showed me that useful machine learning does not always need labeled answe
 
 ---
 
-**Day 10 of my AI Career Path — learning one concept, one model, and one project at a time.**
+**Day 10 of my AI Career Path - learning one concept, one model, and one project at a time.**
