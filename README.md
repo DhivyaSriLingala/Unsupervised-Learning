@@ -118,23 +118,27 @@ I compared the descriptive statistics of anomalous houses and plotted normal and
 
 ## Knowledge Check
 
-### 1. Why should the data be scaled before applying KMeans?
+1. Why should the data be scaled before applying KMeans?
+2. How do the elbow method and silhouette score help select the number of clusters?
+3. What does an explained variance ratio of 0.40 mean for a principal component?
+4. Why are PCA loadings useful?
+5. What do `1`, `-1`, and `contamination=0.05` mean in Isolation Forest?
 
 **Answer:** KMeans assigns points using distance. A feature with large numerical values, such as area, could overpower a smaller-scale feature, such as bedrooms. Scaling gives the features a more comparable influence.
 
-### 2. How do the elbow method and silhouette score help select the number of clusters?
+### 2. 
 
 **Answer:** The elbow method looks for the point where adding more clusters produces only a small improvement in inertia. The silhouette score measures cluster cohesion and separation, with higher values generally being better. Considering both provides stronger evidence for choosing `K`.
 
-### 3. What does an explained variance ratio of 0.40 mean for a principal component?
+### 3. 
 
 **Answer:** It means that the component captures 40% of the total variance, or information represented by variation, in the scaled dataset.
 
-### 4. Why are PCA loadings useful?
+### 4. 
 
 **Answer:** Loadings show how strongly each original feature contributes to a principal component. They allow components to be interpreted in practical terms, such as a component representing house size because area, bedrooms, and bathrooms have strong loadings.
 
-### 5. What do `1`, `-1`, and `contamination=0.05` mean in Isolation Forest?
+### 5. 
 
 **Answer:** A prediction of `1` represents a normal observation, while `-1` represents a detected anomaly. A contamination value of `0.05` tells the model to treat approximately 5% of observations as outliers when setting its decision threshold.
 
