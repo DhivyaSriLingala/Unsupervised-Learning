@@ -139,8 +139,5 @@ I compared the descriptive statistics of anomalous houses and plotted normal and
 
 ## Key Takeaway
 
-Day 10 showed me that useful machine learning does not always need labeled answers. KMeans can reveal groups, PCA can reveal the most important directions in complex data, and Isolation Forest can reveal unusual observations. Together, these techniques turn raw, unlabeled data into patterns that can support real business decisions.
+Today, It showed me that useful machine learning does not always need labeled answers. KMeans can reveal groups, PCA can reveal the most important directions in complex data, and Isolation Forest can reveal unusual observations. Together, these techniques turn raw, unlabeled data into patterns that can support real business decisions.
 
----
-
-**Day 10 of my AI Career Path - learning one concept, one model, and one project at a time.**
