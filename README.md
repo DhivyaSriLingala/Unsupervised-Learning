@@ -135,6 +135,8 @@ I compared the descriptive statistics of anomalous houses and plotted normal and
 4. Loadings show how strongly each original feature contributes to a principal component. They allow components to be interpreted in practical terms, such as a component representing house size because area, bedrooms, and bathrooms have strong loadings.
 5. A prediction of `1` represents a normal observation, while `-1` represents a detected anomaly. A contamination value of `0.05` tells the model to treat approximately 5% of observations as outliers when setting its decision threshold.
 
+</details>
+
 ## Key Takeaway
 
 Day 10 showed me that useful machine learning does not always need labeled answers. KMeans can reveal groups, PCA can reveal the most important directions in complex data, and Isolation Forest can reveal unusual observations. Together, these techniques turn raw, unlabeled data into patterns that can support real business decisions.
