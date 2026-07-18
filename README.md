@@ -124,6 +124,11 @@ I compared the descriptive statistics of anomalous houses and plotted normal and
 4. Why are PCA loadings useful?
 5. What do `1`, `-1`, and `contamination=0.05` mean in Isolation Forest?
 
+
+
+<details>
+<summary><strong>Answer key</strong></summary>
+
 **Answer:** KMeans assigns points using distance. A feature with large numerical values, such as area, could overpower a smaller-scale feature, such as bedrooms. Scaling gives the features a more comparable influence.
 
 ### 2. 
